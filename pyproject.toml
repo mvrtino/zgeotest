@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kmz-sondagens"
+version = "1.0.0"
+description = "Gera arquivos KMZ/KML para Google Earth a partir de coordenadas de sondagens (UTM ou geográficas)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pyproj>=3.4"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+kmz-sondagens = "kmz_sondagens.cli:main"
+
+[tool.setuptools]
+packages = ["kmz_sondagens"]

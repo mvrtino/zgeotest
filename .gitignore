@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+# saídas geradas
+*.kmz
+*.kml
+# dados reais de campo não devem ir para o repositório
+dados/
